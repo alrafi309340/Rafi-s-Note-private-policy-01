@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="theme-color" content="#0c0913" /><link rel="icon" type="image/jpeg" href="./app-icon.jpg" /><link rel="preconnect" href="https://fonts.googleapis.com" /><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" /><link rel="stylesheet" href="./style.css" /><title>Privacy Policy — Rafi's Note</title></head>
+<body><div class="progress"></div><div class="aurora"><i></i><i></i><i></i></div><canvas id="fx"></canvas><div class="glow"></div><nav><a class="brand" href="./index.html"><img src="./app-icon.jpg" alt="" />Rafi's Note</a><div class="links"><a href="./index.html" >Home</a><a href="./privacy-policy.html" class="on">Privacy</a><a href="./terms-of-service.html" >Terms</a></div></nav>
+<main><div class="wrap">
+<header class="lhead"><img src="./app-icon.jpg" alt="Rafi's Note icon" /><h1>Privacy <span class="grad">Policy</span></h1>
+<p>Rafi's Note (<code>com.aistudio.rafisnote.zhsqad</code>) &bull; Effective date: December 2026</p>
+<div class="chips"><span>No ads</span><span>No data selling</span><span>Limited Use compliant</span><span>Least-privilege scopes</span></div></header>
+<div class="legal">
+<aside class="toc"><b>On this page</b><a href="#s1">Information we access</a><a href="#s2">Drive API &amp; scopes</a><a href="#s3">Storage &amp; sharing</a><a href="#s4">Deleting data</a><a href="#s5">Contact</a></aside>
+<div class="doc">
+<div class="blk rv"><p>Rafi's Note ("the App") is committed to protecting your privacy and giving you full control over your personal study notes, folders, and academic documents. This Privacy Policy explains what information the App accesses, how it is stored, and how Google OAuth permissions are used.</p></div>
+
+<div class="blk rv" id="s1"><h2><i>1</i>Information We Access</h2><ul>
+<li><strong>Google Account Identity:</strong> When you tap <em>Continue with Google</em>, the App receives your basic profile name, email address, and Google account identifier via Google Sign-In (<code>openid</code>, <code>email</code>, <code>profile</code>) solely to identify your active profile and connect it with your Google Drive storage.</li>
+<li><strong>Notes, Folders &amp; Attachments:</strong> Study notes, folder structures, images, PDFs, DOCX files, and custom profile settings you create inside Rafi's Note are stored locally in your device's private SQLite database.</li>
+<li><strong>Optional Profile Lock Password:</strong> If you choose to set a local profile lock password, it is securely hashed on-device to protect profile switching.</li></ul></div>
+
+<div class="blk rv" id="s2"><h2><i>2</i>Google Drive API &amp; OAuth Scopes</h2>
+<p>Rafi's Note connects directly from your Android device to your personal Google Drive account using only limited, least-privilege scopes:</p>
+<div class="scope">
+<div><code>https://www.googleapis.com/auth/drive.appdata</code><p>Used strictly to store and restore your profile snapshot backup (<code>rafisnote_backup_&lt;uid&gt;.zip</code>) in the hidden App Data folder of your own Google Drive.</p></div>
+<div><code>https://www.googleapis.com/auth/drive.file</code><p>Used strictly to upload, update, and open notes, study folders, and files created or selected by you inside Rafi's Note.</p></div></div>
+<div class="note"><strong>Google API Services User Data Policy Compliance:</strong> Rafi's Note's use and transfer of information received from Google APIs adheres strictly to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the <strong>Limited Use</strong> requirements. The App never reads unrelated files from your Google Drive, never uses Drive data for advertising, and never trains AI/ML models on your Google Drive data.</div></div>
+
+<div class="blk rv" id="s3"><h2><i>3</i>Data Storage, Sharing &amp; Retention</h2><ul>
+<li><strong>No External Developer Server Selling Data:</strong> Your notes and uploaded attachments reside directly on your Android device and, when synced, in your own Google Drive account.</li>
+<li><strong>No Third-Party Ads or Data Brokers:</strong> We do not sell, rent, or trade your personal information, email address, or study materials with any third party.</li>
+<li><strong>Offline &amp; ZIP Portability:</strong> You can export your entire profile as a local <code>.ZIP</code> backup at any time or restore it offline without an internet connection.</li></ul></div>
+
+<div class="blk rv" id="s4"><h2><i>4</i>Deleting Your Data &amp; Revoking Access</h2>
+<p>You may disconnect Google Drive sync inside Settings, delete local profiles inside the App, or delete the Rafi's Note folder and app backup data directly from your Google Drive. You can also revoke Rafi's Note's access anytime from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> page.</p></div>
+
+<div class="blk rv" id="s5"><h2><i>5</i>Contact Us</h2>
+<p>If you have any questions about this Privacy Policy or data handling in Rafi's Note, please contact the developer at: <a href="mailto:alr309340@gmail.com">alr309340@gmail.com</a></p></div>
+
+<div class="back"><a class="btn" href="./index.html">&larr; Back to home</a><a class="btn p" href="./terms-of-service.html">Read Terms of Service &rarr;</a></div>
+</div></div></div></main><footer><p>Developer contact: <a href="mailto:alr309340@gmail.com">alr309340@gmail.com</a></p><p><a href="./index.html">Home</a> &bull; <a href="./privacy-policy.html">Privacy Policy</a> &bull; <a href="./terms-of-service.html">Terms of Service</a></p><p style="margin-top:6px">&copy; 2026 Rafi&#39;s Note. All rights reserved.</p></footer><script src="./app.js"></script></body></html>
